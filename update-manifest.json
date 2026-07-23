@@ -1,11 +1,11 @@
 {
-  "version": "1.3.9",
-  "title": "栗仁智能分镜系统 v1.3.9",
-  "publishedAt": "2026-07-22",
-  "downloadUrl": "https://github.com/lizaaa-arch/zaza-release/releases/download/v1.3.9/zaza-storyboard-v1.3.9-channel-mac.zip",
-  "releasePageUrl": "https://github.com/lizaaa-arch/zaza-release/releases/tag/v1.3.9",
-  "size": "377 MB",
-  "sha256": "6ecd5c207241571553bfe17cd903ae224042d60a3e3b0498fd577662de15c00a",
+  "version": "1.3.10",
+  "title": "栗仁智能分镜系统 v1.3.10",
+  "publishedAt": "2026-07-23",
+  "downloadUrl": "https://github.com/lizaaa-arch/zaza-release/releases/download/v1.3.10/zaza-storyboard-v1.3.10-channel-mac.zip",
+  "releasePageUrl": "https://github.com/lizaaa-arch/zaza-release/releases/tag/v1.3.10",
+  "size": "384 MB",
+  "sha256": "1fdc5fd99c93ac5d93b07281d2d21eb5648c7b2c28d97d3cf5e90094aaf358ba",
   "minimumVersion": "1.3.7",
   "notes": [
     "修复了一些已知的问题。"
