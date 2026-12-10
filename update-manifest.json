@@ -1,13 +1,14 @@
 {
-  "version": "1.3.11",
-  "title": "栗仁智能分镜系统 v1.3.11",
-  "publishedAt": "2026-09-09",
-  "downloadUrl": "https://github.com/lizaaa-arch/zaza-release/releases/download/v1.3.11/zaza-storyboard-v1.3.11-channel-mac.zip",
-  "releasePageUrl": "https://github.com/lizaaa-arch/zaza-release/releases/tag/v1.3.11",
-  "size": "393.4 MB",
-  "sha256": "724d0e0c15a8d600f4e94e1d6b734fdab9e364f7136a8005bdac6c09a87ce888",
+  "version": "1.4.5",
+  "title": "栗仁智能分镜系统 v1.4.5",
+  "publishedAt": "2026-12-10",
+  "downloadUrl": "https://github.com/lizaaa-arch/zaza-release/releases/download/v1.4.5/zaza-storyboard-v1.4.5-channel-mac.zip",
+  "releasePageUrl": "https://github.com/lizaaa-arch/zaza-release/releases/tag/v1.4.5",
+  "size": "393.8 MB",
+  "sha256": "dfa6d5df1f85b796d34649806df8f287a151d425c09c103cd4b2c1571bb5d76a",
   "minimumVersion": "1.3.7",
   "notes": [
-    "修复了一些已知的问题。"
+    "新增分镜大师，支持双栏编辑、五色高光和分类制作表。",
+    "支持飞书文档导出和 Rundown PDF，保留稿件备份与原有项目。"
   ]
 }
